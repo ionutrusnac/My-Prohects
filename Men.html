@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="Style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop|Men|yeezyteagi.md</title>
+</head>
+<body>
+  <style>
+    .header a:nth-child(2) {
+      color: #000000;
+    }
+
+    .header a:nth-child(2):hover {
+      color: #03A4FF;
+    }
+
+    .header a:nth-child(4) {
+      color: #03A4FF;
+    }
+  </style>
+    <div class="header">
+      <a href="HomePage.html"><img src="/img/Logo.jpg" alt="logo" width="106.67" height="100"></a>
+      <a href="HomePage.html">Home</a>
+      <a href="Shop.html">Shop</a>
+      <a href="Men.html">Men</a>
+      <a href="Women.html">Women</a>
+      <a href="AboutUs.html">About Us</a>
+      <a href="ShoppingCart.html" class="icons"><img src="/img/Cart.png" alt="Shopping Cart"></a>
+      <a href="Favorites.html" class="icons"><img src="/img/Favorites.png" alt="Favorites"></a>
+      <a href="Account.html" class="icons"><img src="/img/Account.png" alt="Account"></a>
+    </div>
+    
+    <div class="shop-container-filter">
+        <button class="filter-toggle-btn">Filter</button>
+        <aside class="filter-sidebar">
+            <div class="filter-container">
+                <h2>Sort By</h2>
+                <div class="filter-group">
+                    <label for="sort">Sort By:</label>
+                    <select id="sort" class="filter" data-filter="sort">
+                        <option value="default">Default</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                        <option value="alpha">Alphabetical</option>
+                    </select>
+                </div>
+                <h2>Filter</h2>
+                <div class="filter-group">
+                    <label for="type">Shoes Type:</label>
+                    <select id="type" class="filter" data-filter="type">
+                        <option value="">All</option>
+                        <option value="Sneakers">Sneakers</option>
+                        <option value="Boots">Boots</option>
+                        <!-- Add more options as needed -->
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="size">Size:</label>
+                    <select id="size" class="filter" data-filter="size">
+                        <option value="">All</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <!-- Add more options as needed -->
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="width">Width:</label>
+                    <select id="width" class="filter" data-filter="width">
+                        <option value="">All</option>
+                        <option value="Narrow">Narrow</option>
+                        <option value="Regular">Regular</option>
+                        <option value="Wide">Wide</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="color">Color:</label>
+                    <select id="color" class="filter" data-filter="color">
+                        <option value="">All</option>
+                        <option value="Black">Black</option>
+                        <option value="White">White</option>
+                        <!-- Add more options as needed -->
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="brand">Brand:</label>
+                    <select id="brand" class="filter" data-filter="brand">
+                        <option value="">All</option>
+                        <option value="Nike">Nike</option>
+                        <option value="Adidas">Adidas</option>
+                        <!-- Add more options as needed -->
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="model">Model:</label>
+                    <select id="model" class="filter" data-filter="model">
+                        <option value="">All</option>
+                        <option value="Air Force 1">Air Force 1</option>
+                        <option value="Campus">Campus</option>
+                        <!-- Add more options as needed -->
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="material">Material:</label>
+                    <select id="material" class="filter" data-filter="material">
+                        <option value="">All</option>
+                        <option value="Leather">Leather</option>
+                        <option value="Synthetic">Synthetic</option>
+                        <!-- Add more options as needed -->
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="price-range">Price:</label>
+                    <div class="price-slider">
+                        <input type="range" id="min-price-range" min="100" max="300" step="1" value="100">
+                        <input type="range" id="max-price-range" min="100" max="300" step="1" value="300">
+                    </div>
+                    <div>
+                        <input type="number" id="min-price" value="100" class="price-input">
+                        <input type="number" id="max-price" value="300" class="price-input">
+                    </div>
+                </div>
+            </div>
+        </aside>
+        <main class="product-list">
+            <!-- Products will be dynamically inserted here -->
+        </main>
+    </div>
+    <button id="load-more">Load More</button>
+    <div id="all-loaded-message" style="display:none;">That's All</div>
+    <script src="script.js"></script>
+</body>
+</html>
